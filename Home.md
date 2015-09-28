@@ -11,7 +11,7 @@ This has code block
 
 
 Introduction
-Installtion
+[Installtion](Installation)
 Usage
 
 
